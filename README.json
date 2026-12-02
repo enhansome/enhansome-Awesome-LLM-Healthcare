@@ -19,7 +19,7 @@
             "open_issues": 6,
             "owner": "shibing624",
             "repo": "MedicalGPT",
-            "stars": 5906,
+            "stars": 5907,
             "topics": [
               "chatgpt",
               "dpo",
@@ -80,7 +80,7 @@
             "open_issues": 23,
             "owner": "llSourcell",
             "repo": "Doctor-Dignity",
-            "stars": 3805,
+            "stars": 3806,
             "topics": []
           },
           "first_seen": "2026-08-28T18:35:17.423Z"
@@ -164,7 +164,7 @@
             "open_issues": 23,
             "owner": "MediaBrain-SJTU",
             "repo": "MING",
-            "stars": 1202,
+            "stars": 1203,
             "topics": [
               "consultation",
               "huggingface",
@@ -189,7 +189,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2023-05-19T09:17:15Z",
-            "open_issues": 31,
+            "open_issues": 30,
             "owner": "SCIR-HI",
             "repo": "Med-ChatGLM",
             "stars": 1042,
@@ -343,10 +343,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2023-07-16T14:33:10Z",
-            "open_issues": 9,
+            "open_issues": 8,
             "owner": "michael-wzhu",
             "repo": "ChatMed",
-            "stars": 630,
+            "stars": 629,
             "topics": []
           },
           "first_seen": "2026-08-28T18:35:17.423Z"
@@ -409,7 +409,7 @@
             "open_issues": 10,
             "owner": "pariskang",
             "repo": "CMLM-ZhongJing",
-            "stars": 542,
+            "stars": 543,
             "topics": [
               "chatbot",
               "chinese-medicine",
@@ -824,7 +824,7 @@
             "open_issues": 87,
             "owner": "OptimalScale",
             "repo": "LMFlow",
-            "stars": 8482,
+            "stars": 8483,
             "topics": [
               "chatgpt",
               "deep-learning",
@@ -965,7 +965,7 @@
             "open_issues": 23,
             "owner": "mbzuai-oryx",
             "repo": "XrayGPT",
-            "stars": 530,
+            "stars": 531,
             "topics": []
           },
           "first_seen": "2026-08-28T18:35:17.423Z"
@@ -1293,7 +1293,7 @@
                 "open_issues": 4,
                 "owner": "thu-coai",
                 "repo": "SafetyBench",
-                "stars": 303,
+                "stars": 304,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:35:17.423Z"
@@ -1368,10 +1368,10 @@
                     "language": null,
                     "license": null,
                     "last_commit": "2026-10-29T06:10:45Z",
-                    "open_issues": 121,
+                    "open_issues": 123,
                     "owner": "BradyFU",
                     "repo": "Awesome-Multimodal-Large-Language-Models",
-                    "stars": 18098,
+                    "stars": 18099,
                     "topics": [
                       "chain-of-thought",
                       "in-context-learning",
@@ -1406,7 +1406,7 @@
                     "open_issues": 30,
                     "owner": "RUCAIBox",
                     "repo": "LLMSurvey",
-                    "stars": 12234,
+                    "stars": 12236,
                     "topics": [
                       "chain-of-thought",
                       "chatgpt",
@@ -1436,10 +1436,10 @@
                     "language": null,
                     "license": null,
                     "last_commit": "2025-09-12T03:08:58Z",
-                    "open_issues": 36,
+                    "open_issues": 37,
                     "owner": "WooooDyy",
                     "repo": "LLM-Agent-Paper-List",
-                    "stars": 8266,
+                    "stars": 8270,
                     "topics": [
                       "agent",
                       "large-language-models",
@@ -1463,10 +1463,10 @@
                     "language": null,
                     "license": null,
                     "last_commit": "2026-11-18T09:53:40Z",
-                    "open_issues": 8,
+                    "open_issues": 9,
                     "owner": "MLGroupJLU",
                     "repo": "LLM-eval-survey",
-                    "stars": 1618,
+                    "stars": 1619,
                     "topics": [
                       "benchmark",
                       "evaluation",
@@ -1564,10 +1564,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2025-07-31T02:38:24Z",
-                "open_issues": 517,
+                "open_issues": 516,
                 "owner": "Hannibal046",
                 "repo": "Awesome-LLM",
-                "stars": 27524,
+                "stars": 27532,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:35:17.423Z"
@@ -1588,7 +1588,7 @@
                 "open_issues": 41,
                 "owner": "AiHubCN",
                 "repo": "Awesome-Chinese-LLM",
-                "stars": 22783,
+                "stars": 22788,
                 "topics": [
                   "awesome-lists",
                   "chatglm",
@@ -1659,7 +1659,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T18:58:54.646Z",
+    "last_updated": "2026-12-02T02:04:31.757Z",
     "original_repository_info": {
       "archived": false,
       "description": "The paper list of the review on LLMs in medicine - \"Large Language Models Illuminate a Progressive Pathway to Artificial Healthcare Assistant: A Review\".",
